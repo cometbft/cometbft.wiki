@@ -1,4 +1,4 @@
-# CometBFT Taxonomy to Upgrades
+# CometBFT Taxonomy of Upgrades
 
 CometBFT is going to change. It’s a fact of life like the sun always rising to the East. It’s important to us as core developers that we can continue to improve CometBFT else we’ll quickly have to find work elsewhere. Yet there’s no point in adding so many delightful features if everyone finds it incredibly annoying to upgrade. What we want from this upcoming work in “Soft Upgrades” is to be able to tick both of these boxes. Before getting started however, I would like to get us all on the same page and using the same terminology. This can help us dissect the many different ways that CometBFT can change and how we can deal with them.
 
