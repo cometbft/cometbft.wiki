@@ -1,0 +1,5 @@
+- [Home](https://github.com/cometbft/cometbft/wiki)
+- Operations
+  - [Node Types](https://github.com/cometbft/cometbft/wiki/Node-Types)
+- Upgrades
+  - [Upgrades Taxonomy](https://github.com/cometbft/cometbft/wiki/Upgrades-Taxonomy)
