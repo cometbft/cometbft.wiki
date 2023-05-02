@@ -1,4 +1,6 @@
 - [Home](https://github.com/cometbft/cometbft/wiki)
+- Product
+  - [Overview](https://github.com/cometbft/cometbft/wiki/Product-Overview)
 - Operations
   - [Node Types](https://github.com/cometbft/cometbft/wiki/Node-Types)
 - Upgrades
