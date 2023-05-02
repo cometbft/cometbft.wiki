@@ -1,4 +1,4 @@
-- [Home](https://github.com/cometbft/cometbft/wiki)
+### [Home](https://github.com/cometbft/cometbft/wiki)
 
 
 ### Product
