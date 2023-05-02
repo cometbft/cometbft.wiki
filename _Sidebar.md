@@ -1,7 +1,11 @@
 - [Home](https://github.com/cometbft/cometbft/wiki)
-- Product
+
+
+### Product
   - [Overview](https://github.com/cometbft/cometbft/wiki/Product-Overview)
-- Operations
+
+### Operations
   - [Node Types](https://github.com/cometbft/cometbft/wiki/Node-Types)
-- Upgrades
+
+### Upgrades
   - [Upgrades Taxonomy](https://github.com/cometbft/cometbft/wiki/Upgrades-Taxonomy)
