@@ -3,7 +3,7 @@
 
 ### Product
   - [Overview](https://github.com/cometbft/cometbft/wiki/Product-Overview)
-  - [Presentations(https://github.com/cometbft/cometbft/wiki/CometBFT-presentations)
+  - [Presentations](https://github.com/cometbft/cometbft/wiki/CometBFT-presentations)
 
 ### Operations
   - [Node Types](https://github.com/cometbft/cometbft/wiki/Node-Types)
