@@ -1,4 +1,4 @@
-# Research topic proposals
+# Research Project Proposals
 
 
 After reviewing a paper from Fernando Pedone, we came up with several proposals for interesting work:
