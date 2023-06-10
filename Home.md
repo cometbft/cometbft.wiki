@@ -1,6 +1,6 @@
 ### Welcome to the CometBFT wiki
 <p align="left" width="100%">
-    <img width="35%" src="https://user-images.githubusercontent.com/1757002/233571977-82e5564f-8564-4c1d-a080-b3b09ac896dd.png">
+    <img width="55%" src="https://user-images.githubusercontent.com/1757002/233571977-82e5564f-8564-4c1d-a080-b3b09ac896dd.png">
 </p> 
 CometBFT is the state machine replication engine for the interchain! It is a fork and successor to Tendermint Core.
 
