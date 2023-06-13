@@ -11,6 +11,6 @@ These presentations below predate CometBFT. They refer to Tendermint Core, but m
 
 - Crazy Things You Can Do With ABCI++, by Evan Forbes (Celestia), July 2022 [Youtube recording](https://www.youtube.com/watch?v=VGdIZLVYoRs)
 - ABCI++: Evolving Tendermint’s Modularity, by Sergio Mena (Informal Systems), June 2022 [Youtube recording](https://www.youtube.com/watch?v=cAR57hZaJtM)
-- CometBFT and ABCI 2.0, by Josef Widder, Feb 2023,[Youtube recording](https://www.youtube.com/watch?v=N9FXRNqtGMI&t=631s)
+- CometBFT and ABCI 2.0, by Josef Widder, Feb 2023, [Youtube recording](https://www.youtube.com/watch?v=N9FXRNqtGMI&t=631s)
 - Intro to ABCI ++ by Callum Waters (Interchain), December 2021 [Youtube recording](https://www.youtube.com/watch?v=UuDrSpo_Q-I)
 - Interchain Conversations II - A Vision for ABCI++, by Dev Ojha (Sikka), Jan 2021 [Youtube recording](https://www.youtube.com/watch?v=jHcI3jFgp_E)
