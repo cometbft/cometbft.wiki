@@ -6,6 +6,12 @@ This is a curated list of use-cases that ABCI++ unlocks for application builders
 
 ## Optimistic block execution
 
+Briefly, this is the ability of the application to execute a block before that block is finalized. _Without_ optimistic execution, the normal flow is (1) CometBFT finalizes a block, then (2) the application executes that block, and finally (3) the application gives control back to CometBFT. These 3 steps execute in a sequence. _With_ optimistic execution, roughly speaking, steps (1) and (2) can run in parallel with one another. This enables shorted block production times.
+
+Optimistic block execution is an optimization feature, and is in the same spirit as [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution) from conventional computing fields (eg databases, computer architecture).
+
+The SDK team describes this feature in more detail [here](https://medium.com/the-interchain-foundation/optimistic-execution-landing-in-the-cosmos-sdk-a28fc72af650) for SDK release v0.50.
+
 ## Threshold Decryption for Mempool Privacy
 
 https://eprint.iacr.org/2022/898
