@@ -63,6 +63,6 @@ If you are a CometBFT user: Please join the community calls, details [here](http
 
 Contact info:
 
-- Developer relations: Aliasgar Merchant [@alijnmerchant21](https://github.com/alijnmerchant21).
+- Developer relations: Aliasgar Merchant [@andynog](https://github.com/andynog).
 - Product owner: Adi Seredinschi [@adizere](https://github.com/adizere).
 - For general inquiries with Informal: Please get in touch with us at <hello@informal.systems>.
