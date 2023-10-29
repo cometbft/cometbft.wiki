@@ -4,6 +4,8 @@ This is a curated list of use-cases that ABCI++ unlocks for application builders
 
 ## Decentralized oracle prices
 
+
+
 ## Optimistic block execution
 
 Briefly, this is the ability of the application to execute a block before that block is finalized. _Without_ optimistic execution, the normal flow is (1) CometBFT finalizes a block, then (2) the application executes that block, and finally (3) the application gives control back to CometBFT. These 3 steps execute in a sequence. _With_ optimistic execution, roughly speaking, steps (1) and (2) can run in parallel with one another. This enables shorted block production times.
